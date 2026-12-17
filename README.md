@@ -43,7 +43,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [llm-chat](https://github.com/fouzo09/llm-chat) | Java expert chatbot built from scratch, without frameworks: streaming, memory and token cost tracking | Python · OpenAI · Gradio |
-| [ask-my-api](https://github.com/fouzo09/ask-my-api) | RAG assistant that answers developer questions about a payment API from its OpenAPI documentation | Python · Claude API · ChromaDB |
+| [ask-my-api](https://github.com/fouzo09/ask-my-api) | RAG assistant that answers developer questions about any REST API from its OpenAPI spec | Python · Claude API · ChromaDB |
 
 ### 🤝 Community
 
