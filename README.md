@@ -1,11 +1,19 @@
-# Hi, I'm Mafouz Diallo 👋
+<h1 align="center">Hi, I'm Mafouz Diallo 👋</h1>
 
-**Software Engineer · Cloud Engineer (AWS Certified) · AI/LLM builder · Fintech**
-📍 Strasbourg, France · 🏢 Objectware, on assignment at EID / Crédit Mutuel · 🌐 [fouzo.site](https://www.fouzo.site)
+<p align="center">
+  <b>Software Engineer · Cloud Engineer (AWS Certified) · AI/LLM · Fintech</b>
+</p>
 
-I build backend systems, cloud architectures and AI-powered tools,
-with a focus on banking, payments and fintech.
-I also lead the **AWS User Group Conakry**, where I help grow the local cloud community.
+<p align="center">
+  📍 Strasbourg, France &nbsp;&nbsp;|&nbsp;&nbsp; 🏢 Objectware · EID / Crédit Mutuel &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 <a href="https://www.fouzo.site">fouzo.site</a>
+</p>
+
+### 👨‍💻 About me
+
+- 💼 Software engineer at **Objectware**, currently on assignment at **EID / Crédit Mutuel**
+- 🏗️ I build backend systems, cloud architectures and AI-powered tools
+- 🏦 Focus on **banking, payments and fintech**
+- ☁️ Lead of the **AWS User Group Conakry**, helping grow the local cloud community
 
 ---
 
