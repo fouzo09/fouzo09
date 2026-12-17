@@ -1,10 +1,7 @@
 <h1 align="center">Hi, I'm Mafouz Diallo 👋</h1>
 
 <p align="center">
-  <b>☁️ Software & Cloud Engineer · AWS Certified</b><br>
-  <b>🤖 AI/LLM</b><br>
-  <b>🏦 Fintech</b><br>
-  <b>🤝 Co-lead AWS UG Conakry</b>
+  <b>Software Engineer · Cloud Engineer (AWS Certified) · AI/LLM · Fintech</b>
 </p>
 
 <p align="center">
