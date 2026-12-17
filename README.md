@@ -13,7 +13,7 @@
 - 💼 Software engineer at **Objectware**, currently on assignment at **EID / Crédit Mutuel**
 - 🏗️ I build backend systems, cloud architectures and AI-powered tools
 - 🏦 Focus on **banking, payments and fintech**
-- ☁️ Lead of the **AWS User Group Conakry**, helping grow the local cloud community
+- ☁️ Co-lead of the **AWS User Group Conakry**, helping grow the local cloud community
 
 ---
 
@@ -47,7 +47,7 @@
 
 ### 🤝 Community
 
-- **Lead, AWS User Group Conakry**: meetups, workshops and talks on AWS
+- **Co-lead, AWS User Group Conakry**: meetups, workshops and talks on AWS
 - Sharing notes and guides: [software engineering notes](https://github.com/fouzo09/notes-ingenierie-logicielle), [Java path](https://github.com/fouzo09/Java-path), [Linux server setup](https://github.com/fouzo09/config-linux-server)
 
 ### 📫 Get in touch
