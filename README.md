@@ -42,7 +42,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [llm-chat](https://github.com/fouzo09/llm-chat) | Chat application built on LLM APIs | Python |
+| [llm-chat](https://github.com/fouzo09/llm-chat) | Java expert chatbot built from scratch, without frameworks: streaming, memory and token cost tracking | Python · OpenAI · Gradio |
 | [doc-chat](https://github.com/fouzo09/doc-chat) | RAG assistant that answers developer questions about a payment API from its OpenAPI documentation | Python · Claude API · ChromaDB |
 
 ### 🤝 Community
